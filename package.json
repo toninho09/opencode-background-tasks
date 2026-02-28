@@ -1,0 +1,30 @@
+{
+  "name": "@toninho09/opencode-background-tasks",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.ts",
+  "description": "OpenCode plugin for executing agent tasks in background with parallel execution support",
+  "keywords": [
+    "opencode",
+    "plugin",
+    "background-tasks",
+    "parallel-execution"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/ui": "^4.0.18",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
